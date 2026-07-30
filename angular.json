@@ -6,5 +6,31 @@
   },
   "newProjectRoot": "projects",
   "projects": {
+    "mtk-lib": {
+      "projectType": "library",
+      "root": "projects/mtk-lib",
+      "sourceRoot": "projects/mtk-lib/src",
+      "prefix": "lib",
+      "architect": {
+        "build": {
+          "builder": "@angular/build:ng-packagr",
+          "configurations": {
+            "production": {
+              "tsConfig": "projects/mtk-lib/tsconfig.lib.prod.json"
+            },
+            "development": {
+              "tsConfig": "projects/mtk-lib/tsconfig.lib.json"
+            }
+          },
+          "defaultConfiguration": "production"
+        },
+        "test": {
+          "builder": "@angular/build:unit-test",
+          "options": {
+            "tsConfig": "projects/mtk-lib/tsconfig.spec.json"
+          }
+        }
+      }
+    }
   }
 }
