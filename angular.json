@@ -37,6 +37,22 @@
             "lintFilePatterns": ["projects/mtk-lib/**/*.ts", "projects/mtk-lib/**/*.html"],
             "eslintConfig": "projects/mtk-lib/eslint.config.js"
           }
+        },
+        "storybook": {
+          "builder": "@storybook/angular-vite:start-storybook",
+          "options": {
+            "configDir": "projects/mtk-lib/.storybook",
+            "browserTarget": "mtk-lib:build",
+            "port": 6006
+          }
+        },
+        "build-storybook": {
+          "builder": "@storybook/angular-vite:build-storybook",
+          "options": {
+            "configDir": "projects/mtk-lib/.storybook",
+            "browserTarget": "mtk-lib:build",
+            "outputDir": "storybook-static"
+          }
         }
       }
     }
