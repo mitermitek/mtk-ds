@@ -1,0 +1,102 @@
+:host {
+  display: block;
+  font-family: var(--font-family-base);
+}
+
+.mtk-banner__surface {
+  border: 1px solid var(--color-primary);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  color: var(--color-primary);
+  padding: var(--spacing-sm) var(--spacing-md);
+}
+
+:host(.mtk-banner--info) .mtk-banner__surface {
+  border-color: var(--color-primary);
+  background: var(--color-surface);
+  color: var(--color-primary);
+}
+
+:host(.mtk-banner--info) .mtk-banner__icon {
+  background: var(--color-primary);
+}
+
+.mtk-banner__content {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+}
+
+.mtk-banner__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--font-size-lg);
+  height: var(--font-size-lg);
+  border-radius: var(--radius-full);
+  background: var(--color-primary);
+  color: var(--color-background);
+  font-weight: var(--font-weight-bold);
+  flex-shrink: 0;
+}
+
+.mtk-banner__message {
+  margin: 0;
+  flex: 1;
+  font-size: var(--font-size-sm);
+  line-height: var(--font-line-height-base);
+}
+
+.mtk-banner__dismiss {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--font-size-md);
+  height: var(--font-size-md);
+  border: 0;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+  padding: 0;
+  flex-shrink: 0;
+}
+
+.mtk-banner__dismiss svg {
+  width: 100%;
+  height: 100%;
+}
+
+.mtk-banner__dismiss:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+:host(.mtk-banner--success) .mtk-banner__surface {
+  border-color: var(--color-success);
+  background: color-mix(in srgb, var(--color-success) 12%, var(--color-background));
+  color: var(--color-success);
+}
+
+:host(.mtk-banner--success) .mtk-banner__icon {
+  background: var(--color-success);
+}
+
+:host(.mtk-banner--warning) .mtk-banner__surface {
+  border-color: var(--color-warning);
+  background: color-mix(in srgb, var(--color-warning) 12%, var(--color-background));
+  color: var(--color-warning);
+}
+
+:host(.mtk-banner--warning) .mtk-banner__icon {
+  background: var(--color-warning);
+}
+
+:host(.mtk-banner--error) .mtk-banner__surface {
+  border-color: var(--color-danger);
+  background: color-mix(in srgb, var(--color-danger) 12%, var(--color-background));
+  color: var(--color-danger);
+}
+
+:host(.mtk-banner--error) .mtk-banner__icon {
+  background: var(--color-danger);
+}
