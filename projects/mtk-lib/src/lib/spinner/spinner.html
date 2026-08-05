@@ -1,0 +1,12 @@
+<div role="status" aria-live="polite" class="mtk-spinner__content">
+  <svg class="mtk-spinner__circle" viewBox="0 0 50 50" aria-hidden="true" focusable="false">
+    <circle class="mtk-spinner__track" cx="25" cy="25" r="20"></circle>
+    <circle class="mtk-spinner__fill" cx="25" cy="25" r="20"></circle>
+  </svg>
+
+  @if (label(); as label) {
+    <span class="mtk-spinner__label">{{ label }}</span>
+  } @else {
+    <span class="mtk-spinner__sr-only">Loading...</span>
+  }
+</div>

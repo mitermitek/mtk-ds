@@ -6,3 +6,4 @@ import './styles/styles.css';
 
 export * from './lib/button/button';
 export * from './lib/mtk-lib';
+export * from './lib/spinner/spinner';
