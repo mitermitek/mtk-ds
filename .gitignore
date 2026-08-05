@@ -46,3 +46,6 @@ Thumbs.db
 *storybook.log
 storybook-static
 documentation.json
+
+tokens/overrides/*
+!tokens/overrides/.gitkeep

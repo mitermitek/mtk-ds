@@ -1,3 +1,5 @@
+import './styles/styles.css';
+
 /*
  * Public API Surface of mtk-lib
  */

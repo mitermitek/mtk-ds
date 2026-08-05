@@ -1,0 +1,48 @@
+{
+  "font": {
+    "family": {
+      "base": {
+        "value": "'Inter', sans-serif"
+      }
+    },
+    "size": {
+      "xs": {
+        "value": "12px"
+      },
+      "sm": {
+        "value": "14px"
+      },
+      "md": {
+        "value": "16px"
+      },
+      "lg": {
+        "value": "24px"
+      },
+      "xl": {
+        "value": "32px"
+      },
+      "xxl": {
+        "value": "48px"
+      }
+    },
+    "weight": {
+      "regular": {
+        "value": "400"
+      },
+      "medium": {
+        "value": "500"
+      },
+      "bold": {
+        "value": "600"
+      }
+    },
+    "lineHeight": {
+      "tight": {
+        "value": "1.2"
+      },
+      "base": {
+        "value": "1.5"
+      }
+    }
+  }
+}

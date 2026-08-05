@@ -3,5 +3,8 @@
   "dest": "../../dist/mtk-lib",
   "lib": {
     "entryFile": "src/public-api.ts"
-  }
+  },
+  "assets": [
+    "src/styles/styles.css"
+  ]
 }
