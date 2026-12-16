@@ -1,0 +1,34 @@
+:host {
+  display: block;
+  font-family: var(--font-family-base);
+}
+
+.mtk-data-table__scroll {
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+.mtk-data-table__scroll:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+.mtk-data-table__table {
+  width: 100%;
+  border-collapse: collapse;
+  color: var(--color-primary);
+  font-size: var(--font-size-sm);
+  line-height: var(--font-line-height-base);
+  text-align: left;
+}
+
+.mtk-data-table__table th,
+.mtk-data-table__table td {
+  border-bottom: 1px solid color-mix(in srgb, var(--color-secondary) 24%, transparent);
+  padding: var(--spacing-sm) var(--spacing-md);
+}
+
+.mtk-data-table__table th {
+  background: var(--color-surface);
+  font-weight: var(--font-weight-bold);
+}

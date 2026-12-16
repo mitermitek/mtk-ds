@@ -1,0 +1,20 @@
+<div class="mtk-data-table__scroll" role="region" aria-label="Data table" tabindex="0">
+  <table class="mtk-data-table__table">
+    <thead>
+      <tr>
+        @for (column of columns(); track column.key) {
+          <th scope="col">{{ column.label }}</th>
+        }
+      </tr>
+    </thead>
+    <tbody>
+      @for (row of rows(); track $index) {
+        <tr>
+          @for (column of columns(); track column.key) {
+            <td>{{ row[column.key] ?? '' }}</td>
+          }
+        </tr>
+      }
+    </tbody>
+  </table>
+</div>
