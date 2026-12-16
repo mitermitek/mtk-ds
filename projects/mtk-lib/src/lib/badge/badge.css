@@ -1,0 +1,36 @@
+:host {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid color-mix(in srgb, var(--color-secondary) 40%, transparent);
+  border-radius: var(--radius-full);
+  background: var(--color-surface);
+  color: var(--color-primary);
+  font-family: var(--font-family-base);
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-medium);
+  line-height: var(--font-line-height-tight);
+  padding: var(--spacing-xs) var(--spacing-sm);
+}
+
+.mtk-badge__label {
+  white-space: nowrap;
+}
+
+:host(.mtk-badge--info) {
+  border-color: var(--color-primary);
+}
+
+:host(.mtk-badge--success) {
+  border-color: var(--color-success);
+  background: color-mix(in srgb, var(--color-success) 14%, var(--color-background));
+}
+
+:host(.mtk-badge--warning) {
+  border-color: var(--color-warning);
+  background: color-mix(in srgb, var(--color-warning) 16%, var(--color-background));
+}
+
+:host(.mtk-badge--error) {
+  border-color: var(--color-danger);
+  background: color-mix(in srgb, var(--color-danger) 12%, var(--color-background));
+}
