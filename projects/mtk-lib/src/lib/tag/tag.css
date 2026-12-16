@@ -1,0 +1,17 @@
+:host {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid color-mix(in srgb, var(--color-secondary) 40%, transparent);
+  border-radius: var(--radius-sm);
+  background: var(--color-surface);
+  color: var(--color-primary);
+  font-family: var(--font-family-base);
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-medium);
+  line-height: var(--font-line-height-tight);
+  padding: var(--spacing-xs) var(--spacing-sm);
+}
+
+.mtk-tag__label {
+  white-space: nowrap;
+}

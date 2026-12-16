@@ -15,3 +15,4 @@ export * from './lib/empty-state/empty-state';
 export * from './lib/list/list';
 export * from './lib/mtk-lib';
 export * from './lib/spinner/spinner';
+export * from './lib/tag/tag';
