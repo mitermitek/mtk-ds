@@ -1,0 +1,8 @@
+<dl class="mtk-description-list">
+  @for (item of items(); track $index) {
+    <div class="mtk-description-list__item">
+      <dt>{{ item.term }}</dt>
+      <dd>{{ item.value }}</dd>
+    </div>
+  }
+</dl>
