@@ -6,6 +6,7 @@ import './styles/styles.css';
 
 export * from './lib/banner/banner';
 export * from './lib/button/button';
+export * from './lib/card/card';
 export * from './lib/data-table/data-table';
 export * from './lib/data-table/data-table.types';
 export * from './lib/mtk-lib';

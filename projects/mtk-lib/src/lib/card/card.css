@@ -1,0 +1,12 @@
+:host {
+  display: block;
+  color: var(--color-primary);
+  font-family: var(--font-family-base);
+}
+
+.mtk-card {
+  border: 1px solid color-mix(in srgb, var(--color-secondary) 24%, transparent);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+  padding: var(--spacing-md);
+}
