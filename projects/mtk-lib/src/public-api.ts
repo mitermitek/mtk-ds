@@ -4,6 +4,7 @@ import './styles/styles.css';
  * Public API Surface of mtk-lib
  */
 
+export * from './lib/avatar/avatar';
 export * from './lib/badge/badge';
 export * from './lib/badge/badge.types';
 export * from './lib/banner/banner';

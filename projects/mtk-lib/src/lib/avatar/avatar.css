@@ -1,0 +1,32 @@
+:host {
+  display: inline-flex;
+  width: 2.5rem;
+  height: 2.5rem;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border-radius: var(--radius-full);
+  background: var(--color-surface);
+  color: var(--color-primary);
+  font-family: var(--font-family-base);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-bold);
+}
+
+.mtk-avatar__image,
+.mtk-avatar__fallback {
+  width: 100%;
+  height: 100%;
+  border-radius: inherit;
+}
+
+.mtk-avatar__image {
+  display: block;
+  object-fit: cover;
+}
+
+.mtk-avatar__fallback {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
