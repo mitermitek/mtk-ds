@@ -9,5 +9,6 @@ export * from './lib/button/button';
 export * from './lib/card/card';
 export * from './lib/data-table/data-table';
 export * from './lib/data-table/data-table.types';
+export * from './lib/list/list';
 export * from './lib/mtk-lib';
 export * from './lib/spinner/spinner';

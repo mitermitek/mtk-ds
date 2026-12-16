@@ -1,0 +1,14 @@
+:host {
+  display: block;
+  color: var(--color-primary);
+  font-family: var(--font-family-base);
+}
+
+.mtk-list {
+  margin: 0;
+  padding-inline-start: var(--spacing-lg);
+}
+
+.mtk-list li + li {
+  margin-block-start: var(--spacing-sm);
+}
