@@ -1,0 +1,9 @@
+:host {
+  display: block;
+}
+
+.mtk-divider {
+  margin-block: var(--spacing-md);
+  border: 0;
+  border-top: 1px solid color-mix(in srgb, var(--color-secondary) 32%, transparent);
+}
