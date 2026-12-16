@@ -1,0 +1,28 @@
+:host {
+  display: block;
+}
+
+.mtk-skeleton {
+  min-height: var(--font-size-md);
+  border-radius: var(--radius-md);
+  background: linear-gradient(
+    90deg,
+    var(--color-surface) 0%,
+    color-mix(in srgb, var(--color-secondary) 16%, var(--color-background)) 50%,
+    var(--color-surface) 100%
+  );
+  background-size: 200% 100%;
+  animation: mtk-skeleton-shimmer 1.5s ease-in-out infinite;
+}
+
+@keyframes mtk-skeleton-shimmer {
+  to {
+    background-position: -200% 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mtk-skeleton {
+    animation: none;
+  }
+}
