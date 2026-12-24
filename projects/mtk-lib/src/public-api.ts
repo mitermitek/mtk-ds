@@ -17,6 +17,8 @@ export * from './lib/description-list/description-list.types';
 export * from './lib/divider/divider';
 export * from './lib/empty-state/empty-state';
 export * from './lib/list/list';
+export * from './lib/modal/modal';
+export * from './lib/modal/modal.types';
 export * from './lib/mtk-lib';
 export * from './lib/skeleton/skeleton';
 export * from './lib/spinner/spinner';

@@ -1,0 +1,121 @@
+:host {
+  display: contents;
+  font-family: var(--font-family-base);
+}
+
+.mtk-modal__dialog {
+  position: fixed;
+  width: min(calc(100vw - (2 * var(--spacing-md))), 32rem);
+  max-height: calc(100vh - (2 * var(--spacing-md)));
+  margin: auto;
+  border: 0;
+  border-radius: var(--radius-lg);
+  padding: 0;
+  background: transparent;
+  color: var(--color-primary);
+  overflow: visible;
+}
+
+.mtk-modal__dialog--small {
+  max-width: 24rem;
+}
+
+.mtk-modal__dialog--medium {
+  max-width: 32rem;
+}
+
+.mtk-modal__dialog--large {
+  width: min(calc(100vw - (2 * var(--spacing-md))), 48rem);
+  max-width: 48rem;
+}
+
+.mtk-modal__dialog::backdrop {
+  background: color-mix(in srgb, var(--color-primary) 48%, transparent);
+}
+
+.mtk-modal__surface {
+  max-height: calc(100vh - (2 * var(--spacing-md)));
+  border: 1px solid color-mix(in srgb, var(--color-secondary) 24%, transparent);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+  box-shadow: 0 20px 48px color-mix(in srgb, var(--color-primary) 24%, transparent);
+  overflow: hidden;
+}
+
+.mtk-modal__header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--spacing-md);
+  border-bottom: 1px solid color-mix(in srgb, var(--color-secondary) 20%, transparent);
+  padding: var(--spacing-md);
+}
+
+.mtk-modal__heading {
+  min-width: 0;
+}
+
+.mtk-modal__title,
+.mtk-modal__description {
+  margin: 0;
+}
+
+.mtk-modal__title {
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-medium);
+  line-height: var(--font-line-height-base);
+}
+
+.mtk-modal__description {
+  margin-top: var(--spacing-xs);
+  color: var(--color-secondary);
+  font-size: var(--font-size-sm);
+  line-height: var(--font-line-height-base);
+}
+
+.mtk-modal__close {
+  flex: 0 0 auto;
+  width: 2.25rem;
+  height: 2.25rem;
+  border: 0;
+  border-radius: var(--radius-md);
+  background: transparent;
+  color: var(--color-primary);
+  cursor: pointer;
+}
+
+.mtk-modal__close svg {
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+.mtk-modal__close:focus-visible {
+  outline: 3px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+.mtk-modal__body {
+  max-height: calc(100vh - 15rem);
+  padding: var(--spacing-md);
+  overflow-y: auto;
+}
+
+.mtk-modal__footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--spacing-sm);
+  border-top: 1px solid color-mix(in srgb, var(--color-secondary) 20%, transparent);
+  padding: var(--spacing-md);
+}
+
+.mtk-modal__confirm--danger {
+  border-color: var(--color-danger);
+  background: var(--color-danger);
+  color: var(--color-background);
+}
+
+.mtk-modal__dialog--small .mtk-modal__footer,
+.mtk-modal__dialog--medium .mtk-modal__footer,
+.mtk-modal__dialog--large .mtk-modal__footer {
+  margin: 0;
+}
