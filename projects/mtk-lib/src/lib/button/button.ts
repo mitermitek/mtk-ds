@@ -14,7 +14,7 @@ import { ButtonSize, ButtonVariant } from './button.types';
     '[class.mtk-button--large]': 'isLarge()',
     '[class.mtk-button--disabled]': 'isDisabled()',
     '[attr.aria-disabled]': 'isDisabled()',
-    '[attr.disabled]': 'isDisabled()',
+    '[attr.disabled]': 'isDisabled() ? "" : null',
     '[attr.tabindex]': 'isDisabled() ? -1 : 0',
     '(keydown)': 'onKeyDown($event)',
   },

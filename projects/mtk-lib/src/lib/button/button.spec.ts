@@ -30,4 +30,26 @@ describe('MtkButton', () => {
   it('should create', () => {
     expect(fixture.componentInstance).toBeTruthy();
   });
+
+  it('enables and disables the native button with the disabled input', async () => {
+    const button: HTMLButtonElement = fixture.nativeElement.querySelector('button');
+    let clicks = 0;
+    button.addEventListener('click', () => clicks++);
+
+    expect(button.disabled).toBe(false);
+    button.click();
+    expect(clicks).toBe(1);
+
+    fixture.componentRef.setInput('disabled', true);
+    await fixture.whenStable();
+    expect(button.disabled).toBe(true);
+    button.click();
+    expect(clicks).toBe(1);
+
+    fixture.componentRef.setInput('disabled', false);
+    await fixture.whenStable();
+    expect(button.disabled).toBe(false);
+    button.click();
+    expect(clicks).toBe(2);
+  });
 });
